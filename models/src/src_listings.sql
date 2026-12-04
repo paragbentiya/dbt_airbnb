@@ -1,3 +1,4 @@
+-- Ephemeral staging model for raw Airbnb listings: renames key fields and preserves raw price string
 WITH raw_listings AS (
     SELECT
         *

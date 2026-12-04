@@ -1,3 +1,4 @@
+-- Ephemeral staging model for raw Airbnb hosts: standardizes column aliases
 WITH raw_hosts AS (
     SELECT
         *

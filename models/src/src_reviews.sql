@@ -1,3 +1,4 @@
+-- Ephemeral staging model for raw Airbnb reviews: standardizes review columns
 WITH raw_reviews AS (
     SELECT
         *

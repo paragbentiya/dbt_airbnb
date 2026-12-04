@@ -1,3 +1,4 @@
+{# Demo macro showing local Jinja variables vs. CLI/project dbt `var()` values. #}
 {% macro learn_variables() %}
    
    {% set your_name_jinja = "Zoltan" %}

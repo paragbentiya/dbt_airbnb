@@ -1,3 +1,6 @@
+-- Incremental fact table for Airbnb reviews:
+-- Generates a deterministic surrogate key (`review_id`), filters out empty review text,
+-- and supports targeted date-range backfills via `start_date` / `end_date` dbt vars.
 {{
     config(
        materialized = 'incremental',

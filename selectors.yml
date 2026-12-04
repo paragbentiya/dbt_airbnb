@@ -1,3 +1,4 @@
+# Custom YAML node selectors for targeted dbt runs/tests
 selectors:
   - name: dim_except_listings_w_hosts
     description: Selects all dim models, excluding dim_listings_w_hosts.

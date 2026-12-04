@@ -1,4 +1,6 @@
+# Unit tests validating mart transformation logic without requiring warehouse data
 unit_tests:
+  # Verifies that reviews written the day after a full moon are flagged as 'full moon'
   - name: unittest_fullmoon_matcher
     model: mart_fullmoon_reviews
     given:

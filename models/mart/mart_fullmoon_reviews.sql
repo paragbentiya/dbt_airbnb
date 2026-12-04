@@ -1,3 +1,5 @@
+-- Microbatch incremental mart enriching reviews with a full-moon indicator:
+-- Flags reviews posted the day after a full moon (`review_date = full_moon_date + 1 day`).
 {{ config(
   materialized = 'incremental',
   incremental_strategy='microbatch',

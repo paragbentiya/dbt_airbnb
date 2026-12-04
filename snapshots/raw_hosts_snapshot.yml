@@ -1,3 +1,4 @@
+# SCD Type 2 snapshot tracking historical changes to raw Airbnb host records
 snapshots:
   - name: scd_raw_hosts
     relation: source('airbnb', 'hosts')

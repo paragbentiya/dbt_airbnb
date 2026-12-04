@@ -1,3 +1,4 @@
+# SCD Type 2 snapshot tracking historical changes to raw Airbnb listing records
 snapshots:
   - name: scd_raw_listings
     relation: source('airbnb', 'listings')

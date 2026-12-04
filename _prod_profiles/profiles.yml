@@ -1,5 +1,9 @@
-dtb_airbnb:
+# Snowflake connection profiles for the `airbnb` dbt project.
+# Profile key matches `profile: 'airbnb'` in dbt_project.yml.
+# All credentials and environment-specific values are injected via environment variables.
+airbnb:
   outputs:
+    # Staging environment targeting AIRBNB.STAGING
     staging:
       type: snowflake
       account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
@@ -13,6 +17,8 @@ dtb_airbnb:
       schema: STAGING
       threads: 4
       warehouse: COMPUTE_WH
+
+    # Production environment targeting AIRBNB.PROD
     prod:
       type: snowflake
       account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
@@ -26,6 +32,8 @@ dtb_airbnb:
       schema: PROD
       threads: 4
       warehouse: COMPUTE_WH
+
+    # Developer sandbox targeting AIRBNB.DBT_<DBT_ENV_NAME>
     dev:
       type: snowflake
       account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"

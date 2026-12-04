@@ -1,3 +1,4 @@
+-- Singular test: fails if any review date is earlier than the associated listing's created_at date
 with l as (
     select * from {{ ref('dim_listings_cleansed') }}
 ),

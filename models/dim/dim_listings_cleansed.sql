@@ -1,3 +1,6 @@
+-- Cleansed listings dimension (view):
+-- 1) Normalizes minimum_nights = 0 to 1
+-- 2) Strips leading '$' from price_str and casts to NUMBER(10,2)
 {{
     config(
         materialized='view'

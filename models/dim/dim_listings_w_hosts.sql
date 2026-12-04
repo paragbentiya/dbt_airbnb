@@ -1,3 +1,5 @@
+-- Joined listings and hosts dimension (table):
+-- Combines cleansed listings with version 2 of dim_hosts_cleansed and tracks the latest updated_at across both tables
 WITH
 l AS (
     SELECT

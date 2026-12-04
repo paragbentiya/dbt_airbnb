@@ -1,3 +1,4 @@
+-- Version 1 of cleansed hosts dimension (view): replaces null host names with 'Anonymous'
 {{
     config(
         materialized='view'

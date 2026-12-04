@@ -1,4 +1,6 @@
 {#
+  Version 2 of cleansed hosts dimension (table with enforced contract in schema.yml).
+  Replaces null host names with 'N/A' instead of 'Anonymous'.
   You might have `view` as the materialization as we only 
   replace `materialized` with `table` when we implement constraints. 
 #}

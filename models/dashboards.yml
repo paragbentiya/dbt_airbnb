@@ -1,4 +1,6 @@
+# Downstream BI exposures tracked in dbt lineage
 exposures:
+  # Superset/Preset executive dashboard powered by listings+hosts and full-moon review models
   - name: executive_dashboard
     label: Executive Dashboard
     type: dashboard

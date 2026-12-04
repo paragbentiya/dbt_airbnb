@@ -1,4 +1,6 @@
+# Model documentation, contracts, versioning, and data quality tests
 models:
+  # Cleansed listings dimension
   - name: dim_listings_cleansed
     description: Cleansed table which contains Airbnb listings.
     data_tests:
@@ -37,14 +39,16 @@ models:
        data_tests:
          - positive_values
 
-  - name: dim_listings_w_hoststs
-    tests:
+  # Denormalized listings + hosts dimension (fixed typo from dim_listings_w_hoststs)
+  - name: dim_listings_w_hosts
+    description: Combined dimension joining cleansed listings with version 2 of cleansed hosts.
+    data_tests:
       - dbt_expectations.expect_table_row_count_to_equal_other_table:
           arguments:
              compare_model: source('airbnb','listings')
     columns:
        - name: price
-         tests:
+         data_tests:
             - dbt_expectations.expect_column_values_to_be_of_type:
                 arguments:
                   column_type: number
@@ -61,7 +65,7 @@ models:
                   config:
                     severity: warn
          
-  
+  # Versioned hosts dimension with enforced schema contract
   - name: dim_hosts_cleansed
     versions:
       - v: 1
